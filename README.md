@@ -42,19 +42,20 @@
 - [x] SDK & NDK Manager (manage Android SDKs and NDKs via terminal)
 - [x] API information for classes and their members (since, removed, deprecated)
 - [x] Log reader (real-time logs for your app)
-- [ ] Language servers
+      
+- [x] Language servers (Native Android)
     - [x] Java
     - [x] XML
     - [x] Kotlin
     
-- [ ] Flutter 
+- [x] Flutter 
     - [x] Dart
         
-- [ ] React Native 
+- [x] React Native 
     - [x] Typescript
     - [x] JavaScript
     
-- [ ] Rust
+- [x] Rust
     - [x] Rust
           
 - [ ] UI Designer
